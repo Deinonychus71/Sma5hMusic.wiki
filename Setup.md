@@ -16,3 +16,22 @@ If you did everything right, the program should launch without error. If you hav
 **This step is necessary to start adding songs.**
 * After launching the program, click "Manage..." > "Create a Mod". Doing so will create a mod under mods/musicmods
 * If you wish to rename the mod folder later, you must do so by first closing the program, rename the folder, and then reopening the program. Issues may happen otherwise.
+
+# Adding a new song
+Before adding a song, you need to create a new mod. Songs can only be imported within mods.
+* Click "Import Songs to..." and select which mod you wish to import a song to.
+* Supporteds format are: IDSP, LOPUS (with Namco header), NUS3AUDIO and BRSTM (through conversion)
+* Once a song is selected, you need to provide a "tone id", it's the id of the song. **This ID must be unique** and the maximum length seems to be 47 characters.
+
+# Edit song properties
+After adding a song, the BGM Properties menu opens and you can configure the song. By default, only a few options are available. If you wish all the fields to appear you can enable "Advanced" in Global Settings.
+* Game: This is the game the song will be attached too. This property is mandatory. If you need a default value, enter "ui_gametitle_none".
+* Series: This field is linked to a game and cannot be edited here
+* Record Type: "Original", "Remix" and "New Remix" are the options.
+* Title: Title of the song as it appears in game. Make sure that the right locale is selected for your game.
+* Author: Author of the song. This field is sometimes left empty. Make sure that the right locale is selected for your game.
+* Copyright: Copyright for the song. This field is sometimes left empty. Make sure that the right locale is selected for your game.
+* Volume: If you don't want to manually increase the volume of a song, the game has an internal volume setting per song. If the song sounds too quiet in game, try to tweak this setting.
+* Sound Test: Uncheck if you wish the song to not appear in Sound Test. Typically used for pinch songs
+* Special Category: Some specific commands to apply on songs. Note that the game supports more than what is currently available. The most notable one is "pinch songs", which will play another song at last stock or last minute (like the SF stage).
+There is a lot more that you can do, but not everything is figured out yet or has a specific UI for it. If you wish to tweak the settings manually, enable "Advanced" mode and edit a song property, this will show new tabs with a lot more fields.
