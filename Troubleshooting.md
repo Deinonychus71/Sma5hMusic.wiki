@@ -1,0 +1,2 @@
+# I updated to version 10.X from version 9.X and the Final Fantasy Playlist doesn't have the new songs, why?
+This is because you already have an edited version of the playlists. You can either add the songs manually, or delete/edit the file mods/musicoverride/playlist_override.json
