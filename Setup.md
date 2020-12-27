@@ -1,3 +1,10 @@
+# Requirements
+This guide assumes that:
+* Arcropolis is installed & working for latest version of SSBU: https://github.com/Raytwo/ARCropolis
+* A dump or data.arc of SSBU (latest version) was made and you know how to use CrossArc to extract files
+* You have a backup of all the mods, all the files that are interacting with this tool. 
+* If important to you: **You have a backup of your game save data**. **I cannot stress this enough: There is still a lot to figure out and we don't yet know if adding more songs can have an impact on your save data.**
+
 # Download Release
 * Download latest release. This release is made to work with version 10.X of SSBU.
 
@@ -58,3 +65,9 @@ This step is completely optional, but is a create tool if you want to add a comp
 * Click "Manage..." above the playlist datagrid, then Create a Playlist
 * Once your done adding songs, click "Manage..." again and "Assign a Stage to playlist"
 * Pick a stage you want, and select the playlist and order ID you want. Save your changes
+
+# Building 
+This last step will build a mod compatible with Arcropolis. **The game files resources/game will not be modified**.
+* Click "Project" > "Build" if you wish to build the mod with cache off. This will create nus3audio and nus3bank files of all your songs and add entries in the prc files, msbt files and bgm_property.bin.
+* [OR] Click "Project" > "Build [with cache]" if you wish to build the mod with cache on. Cache on means that nus3audio files will be generated and cached in a "Cache" folder to be reused for future builds to improve performance. It also means that if you go around and change tone ids manually or rename songs, you might need to wipe the cache. If you're unsure, pick "Build" without cache.
+* Finally, move all the files from the output folder (by default "ArcOutput" to your sd card in ultimate/mods/[nameofmod]
