@@ -1,1 +1,4 @@
-Welcome to the Sm5shMusic wiki!
+* [Setup](Setup)
+* [Limitations](Limitations)
+* [FAQ](FAQ)
+* [Troubleshooting](Troubleshooting)
