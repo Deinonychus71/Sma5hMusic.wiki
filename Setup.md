@@ -18,7 +18,7 @@ If you did everything right, the program should launch without error. If you hav
 * If you wish to rename the mod folder later, you must do so by first closing the program, rename the folder, and then reopening the program. Issues may happen otherwise.
 
 # Adding a new song
-Before adding a song, you need to create a new mod. Songs can only be imported within mods.
+Before adding a song, you need to create a new mod. Songs can only be imported within mods. Please notice that adding a new song is not enough for it to be playable in a stage. You will need to add it in a playlist (Check below)
 * Click "Import Songs to..." and select which mod you wish to import a song to.
 * Supporteds format are: IDSP, LOPUS (with Namco header), NUS3AUDIO and BRSTM (through conversion)
 * Once a song is selected, you need to provide a "tone id", it's the id of the song. **This ID must be unique** and the maximum length seems to be 47 characters.
@@ -40,3 +40,21 @@ You can add new game entries to go with your songs. For example "Perfect Dark".
 * Click "Manage..." > Create game
 * Enter a game title. The name must be unique.
 * Pick a series. At this time, it isn't possible to add a new series. The Series "etc" is usually the default series.
+
+# Reorder songs
+Songs that are set up to appear in Sound Test can be reordered. In order to do so, just drag & drop songs before or after another song to move it. This can get pretty tedious, but is thankfully easier when combined with filters. For example, if you add Final Fantasy songs, filter the series "Final Fantasy, and then you can move the new songs around the existing indexes for final fantasy songs.
+
+# Add a song in a playlist
+Once the songs were added, you need to add your songs to a playlist.
+* On the top right corner, click "Playlists"
+* Click "Select a playlist..." and pick the playlist you wish to edit. If you need to know which playlist plays on which stage, check "Assign a playlist to a stage" below.
+* From there, you only need to drag & drop songs from the left datagrid to the right.
+* "Incidence" is the likely of a song to be played. The value ranges from 0 to 10000. The default value can be edited in "Global Settings".
+* Each playlist has 16 different "order" sequences. For example, the "Mario" playlist is played on multiple stages, but songs are ordered differently.
+
+# Create a playlist / Assign a stage to playlist
+This step is completely optional, but is a create tool if you want to add a completely new playlist for a specific stage. For example, if you want the Luigi Mansion stage to only have ghost/mansion themed songs, you can now do so.
+* On the top right corner, click "Playlists"
+* Click "Manage..." above the playlist datagrid, then Create a Playlist
+* Once your done adding songs, click "Manage..." again and "Assign a Stage to playlist"
+* Pick a stage you want, and select the playlist and order ID you want. Save your changes
