@@ -1,2 +1,3 @@
-[Setup](Setup)
-[FAQ](FAQ)
+* [Setup](Setup)
+* [FAQ](FAQ)
+* [Troubleshooting](Troubleshooting)
