@@ -12,3 +12,12 @@ While the tool doesn't let you replace existing song with arbitrary nus3audio, y
 
 # Can I add new series?
 * This tool cannot currently create new series. This is because of a limitation from Arcropolis.
+
+# Can I reset the Sound Test order?
+* Yes, just delete the file mods/modsoverride/order_override.json
+
+# Can I reset playlists?
+* Yes, just delete the file mods/modsoverride/playlist_override.json and stage_override.json
+
+# Can I reset my modifications to core songs / game titles?
+* Yes, just delete the file mods/modsoverride/core_game_override.json
