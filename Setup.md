@@ -34,3 +34,9 @@ After adding a song, the BGM Properties menu opens and you can configure some pr
 * **Volume**: If you don't want to manually increase the volume of a song, the game has an internal volume setting per song. If the song sounds too quiet in game, try to tweak this setting.
 * **Sound Test**: Uncheck if you wish the song to not appear in Sound Test. Typically used for pinch songs
 * **Special Category**: Some specific commands to apply on songs. Note that the game supports more than what is currently available. The most notable one is "pinch songs", which will play another song at last stock or last minute (like the SF stage).
+
+# Add game
+You can add new game entries to go with your songs. For example "Perfect Dark". 
+* Click "Manage..." > Create game
+* Enter a game title. The name must be unique.
+* Pick a series. At this time, it isn't possible to add a new series. The Series "etc" is usually the default series.
