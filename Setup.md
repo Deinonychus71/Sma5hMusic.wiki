@@ -4,6 +4,7 @@ This guide assumes that:
 * A dump or data.arc of SSBU (latest version) was made and you know how to use CrossArc to extract files
 * You have a backup of all the mods, all the files that are interacting with this tool. 
 * If important to you: **You have a backup of your game save data**. **I cannot stress this enough: There is still a lot to figure out and we don't yet know if adding more songs can have an impact on your save data.**
+* Also important: **This mod is not safe online!**
 
 # Download Release
 * Download latest release. This release is made to work with version 10.X of SSBU.
