@@ -13,7 +13,7 @@ This guide assumes that:
 In order to work, you need to extract some files from the game.
 * Extract the msbt files in resources/game/ui/message/ using CrossArc. At least msg_bgm+{locale}.msbt and msb_title+{locale}.msbt must be present.
 * Extract ui_bgm_db.prc, ui_gametitle_db.prc and ui_stage_db.prc in resources/game/ui/params/database/ using CrossArc.
-* Extract **nus3bank "bgm_j48_fsg_konosekainoitadakide"** from Ultimate in resources/nus3bank and rename it 'template.nus3bank'
+* Extract nus3bank **bgm_j48_fsg_konosekainoitadakide** from Ultimate in resources/nus3bank and rename it 'template.nus3bank'
 * [Optional] Extract all nus3audio songs from Ultimate in resources/game/stream;/sound/bgm. This is needed if you want to listen to core songs.
 
 # Launching the program
