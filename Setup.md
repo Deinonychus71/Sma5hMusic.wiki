@@ -7,7 +7,7 @@ This guide assumes that:
 * Also important: **This mod is not safe online!**
 
 # Download Release
-* Download latest release. This release is made to work with version 10.X of SSBU.
+* Download latest release. This release is made to work with version 11.X of SSBU.
 
 # Game Files
 In order to work, you need to extract some files from the game.
