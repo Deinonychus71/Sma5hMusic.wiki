@@ -9,10 +9,12 @@ A bug was introduced in patch 1.42 due to the discovery of new hashes and some v
 under PRC DBRoot:
 - is_selected_original: set to true
 - is_selected_movie_edit: set to true (optional)
+
 If you edited DLC original songs, it is also possible the following values were altered:
 - dlc_ui_chara_id
 - dlc_mii_hat_motif_id
 - dlc_mii_body_motif_id
+
 If the values aren't there, the easiest way to fix is wipe MusicOverride/core_game_override.json and restart
 This is a one time fix. Future songs won't have this issue.
 I'll provide a command in software to automatically reapply is_selected_original / is_selected_movie_edit soon
