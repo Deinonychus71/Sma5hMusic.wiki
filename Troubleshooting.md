@@ -15,6 +15,8 @@ If you edited DLC original songs, it is also possible the following values were 
 - dlc_mii_hat_motif_id
 - dlc_mii_body_motif_id
 
-If the values aren't there, the easiest way to fix is wipe MusicOverride/core_game_override.json and restart
+If the values aren't there, the easiest way to fix is wipe MusicOverride/core_game_override.json and restart.
+
 This is a one time fix. Future songs won't have this issue.
-I'll provide a command in software to automatically reapply is_selected_original / is_selected_movie_edit soon
+
+I'll provide a command in software to automatically reapply is_selected_original / is_selected_movie_edit soon.
