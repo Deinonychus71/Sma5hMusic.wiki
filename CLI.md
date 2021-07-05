@@ -1,5 +1,3 @@
-## CLI
-
 The CLI hasn't been maintained in a while but should still work to generate mods. You will have to generate the json manually though.
 
 1.  Create a folder in /Mods/MusicMods. This folder can contains several audio files and a metadata file 'metadata_mod.json'. An example is provided.
