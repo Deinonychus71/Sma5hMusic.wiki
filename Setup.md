@@ -9,12 +9,23 @@ This guide assumes that:
 # Download Release
 * Download latest release. This release is made to work with version 12.X of SSBU.
 
-# Game Files
+# Game files
 In order to work, you need to extract some files from the game.
-* Extract the msbt files in resources/game/ui/message/ using CrossArc. At least msg_bgm+{locale}.msbt and msg_title+{locale}.msbt must be present.
-* Extract ui_bgm_db.prc, ui_gametitle_db.prc and ui_stage_db.prc in resources/game/ui/params/database/ using CrossArc.
-* Extract nus3bank **bgm_j48_fsg_konosekainoitadakide.nus3bank** from Ultimate in resources/nus3bank and rename it 'template.nus3bank'
-* [Optional] Extract all nus3audio songs from Ultimate in resources/game/stream;/sound/bgm. This is needed if you want to listen to core songs.
+## MSBT Files (localization files)
+* Extract the msbt files from the game directory (location: `ui/message/`) using CrossArc. 
+* Copy the extracted files to `resources/game/ui/message/` in Sm5shMusic. 
+* At least msg_bgm+{locale}.msbt and msg_title+{locale}.msbt must be present.
+
+## PRC files
+* Extract ui_bgm_db.prc, ui_gametitle_db.prc and ui_stage_db.prc from the game directory (location: `ui/params/database/`) using CrossArc. 
+* Copy the extracted files to `resources/game/ui/params/database/` in Sm5shMusic. 
+
+## Audio files
+* Extract nus3bank **bgm_j48_fsg_konosekainoitadakide.nus3bank** from the game directory (location: `stream;/sound/bgm`) using CrossArc.
+* Copy the extracted files to `resources/` in Sm5shMusic and rename it `template.nus3bank`. 
+* Note that any nus3bank file should work, but in case of issues please try this specific file first.
+* [Optional] Extract all nus3audio songs from from the game directory (location: `stream;/sound/bgm`) using CrossArc.
+* Copy the extracted files to `resources/game/stream;/sound/bgm/`. This is needed if you want to listen to core songs.
 
 # Launching the program
 If you did everything right, the program should launch without error. If you have an error make sure all the files are where they should be and check the troubleshooting section
