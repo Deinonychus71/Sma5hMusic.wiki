@@ -12,7 +12,7 @@ This guide assumes that:
 # Game files
 In order to work, you need to extract some files from the game.
 ## MSBT Files (localization files)
-* Extract the msbt files from the game directory (location: `ui/message/`) using CrossArc. For MSBT files make sure to select **"Language: All" to get all the files named like "msg_title+{locale}.msbt"**.
+* Extract the msbt files from the game directory (location: `ui/message/`) using CrossArc. **For MSBT files make sure to select "Language: All" to get all the files named like "msg_title+{locale}.msbt".**
 * Copy the extracted files to `resources/game/ui/message/` in Sm5shMusic. 
 * At least `msg_bgm+{locale}.msbt` and `msg_title+{locale}.msbt` must be present.
 
